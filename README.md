@@ -15,10 +15,10 @@ Persistent asset repository skeleton for **optional GPU runtime packs, CI Python
 | `python-runtime-arm64` | CI Python base | `python-runtime-arm64-f8df308b918750a4.tgz` | 17.18 MiB | Pending |
 | `python-runtime-x86_64` | CI Python base | `python-runtime-x86_64-7b7b393c53c83715.tgz` | 17.49 MiB | Pending |
 | `steinberg-vst3sdk` | CI SDK input | `Steinberg-vst3sdk-3cdf9ca5d1f5b1b21e0a86832aa4abe55607bd96.zip` | 13.55 MiB | Pending |
-| `juce` | CI SDK input | `JUCE` (from `native-inputs.json`) | 25.8 MiB | Pending |
-| `ara-library` | CI SDK input | `ARA_Library` (from `native-inputs.json`) | 2.3 MiB | Pending |
-| `ara-api` | CI SDK input | `ARA_API` (from `native-inputs.json`) | 1.8 MiB | Pending |
-| `ara-sdk` | CI SDK input | `ARA_SDK` (from `native-inputs.json`) | ~10 KiB | Pending |
+| `juce` | CI SDK input | `JUCE-91ad83ae34a81e0833b1a2b0866f54846370ae53.zip` | 25.83 MiB | Yes |
+| `ara-library` | CI SDK input | `ARA_Library-d18a6a5e489816316be84a9de0eaf7307bc1abe4.zip` | 2.29 MiB | Yes |
+| `ara-api` | CI SDK input | `ARA_API-65ec5c43b943a48cb5446f448a0492db6af8534b.zip` | 1.82 MiB | Yes |
+| `ara-sdk` | CI SDK input | `ARA_SDK-0005c532bb03eb210e7bb490329fc6d7ba1792c7.zip` | 0.01 MiB | Yes |
 
 ### Optional Prebuilt Wheel Note
 

@@ -4,6 +4,10 @@
   "version": "1.0.0",
   "cadence": "persistent",
   "source_repo": "Qing-Audio/QQ-Daddy",
+  "cn_mirror_policy": {
+    "strategy": "cn-mirror-first",
+    "note": "End-user Python runtimes use official Python 3.15.3 installer + CN PyPI mirrors. GPU packs (CUDA/cuDNN) and legacy CPython 3.11 CI tarballs/SDKs remain pinned here for reference and optional offline/CI use."
+  },
   "source_files": [
     "packaging/stems-windows-x64-1.0.0.json.gz",
     "packaging/macos/native-inputs.json",
@@ -63,41 +67,41 @@
       "id": "juce",
       "category": "ci-sdk",
       "platform": "all",
-      "filename": "JUCE",
-      "bytes": null,
-      "mib": 25.8,
-      "sha256": null,
-      "note": "Referenced in packaging/macos/native-inputs.json"
+      "filename": "JUCE-91ad83ae34a81e0833b1a2b0866f54846370ae53.zip",
+      "bytes": 27088189,
+      "mib": 25.83,
+      "sha256": "fa9486b18c3624bc74a8146bfad4aa100101f210849f1f65b44f4011096b47ae",
+      "note": "Pinned from Qing-Audio/QQ-Daddy packaging/macos/native-inputs.json"
     },
     {
       "id": "ara-library",
       "category": "ci-sdk",
       "platform": "all",
-      "filename": "ARA_Library",
-      "bytes": null,
-      "mib": 2.3,
-      "sha256": null,
-      "note": "Referenced in packaging/macos/native-inputs.json"
+      "filename": "ARA_Library-d18a6a5e489816316be84a9de0eaf7307bc1abe4.zip",
+      "bytes": 2398924,
+      "mib": 2.29,
+      "sha256": "1ce49de46dad4f95b62102600183ee03a3dc3187b3be54b5596a88c52aabdc65",
+      "note": "Pinned from Qing-Audio/QQ-Daddy packaging/macos/native-inputs.json"
     },
     {
       "id": "ara-api",
       "category": "ci-sdk",
       "platform": "all",
-      "filename": "ARA_API",
-      "bytes": null,
-      "mib": 1.8,
-      "sha256": null,
-      "note": "Referenced in packaging/macos/native-inputs.json"
+      "filename": "ARA_API-65ec5c43b943a48cb5446f448a0492db6af8534b.zip",
+      "bytes": 1910319,
+      "mib": 1.82,
+      "sha256": "3729436772bd333ee5859320d7593259ce9572e1b920b60e019061ff8da70615",
+      "note": "Pinned from Qing-Audio/QQ-Daddy packaging/macos/native-inputs.json"
     },
     {
       "id": "ara-sdk",
       "category": "ci-sdk",
       "platform": "all",
-      "filename": "ARA_SDK",
-      "bytes": null,
+      "filename": "ARA_SDK-0005c532bb03eb210e7bb490329fc6d7ba1792c7.zip",
+      "bytes": 10596,
       "mib": 0.01,
-      "sha256": null,
-      "note": "Referenced in packaging/macos/native-inputs.json"
+      "sha256": "24b693f89a353ed008e70c18bd934c2520df22ac578ee2236a3f68abf98df2e4",
+      "note": "Pinned from Qing-Audio/QQ-Daddy packaging/macos/native-inputs.json"
     }
   ]
 }
