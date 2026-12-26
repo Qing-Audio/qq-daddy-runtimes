@@ -1,0 +1,19 @@
+# Large binaries, GPU packs, SDK zips & wheels (never commit)
+*.zip
+*.tgz
+*.tar.gz
+*.7z
+*.whl
+*.dll
+*.dylib
+*.so
+dist/
+downloads/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+*.log

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "repo": "qq-daddy-runtimes",
+  "version": "1.0.0",
+  "cadence": "persistent",
+  "source_repo": "Qing-Audio/QQ-Daddy",
+  "source_files": [
+    "packaging/stems-windows-x64-1.0.0.json.gz",
+    "packaging/macos/native-inputs.json",
+    "private-build-transfer-1.5.15"
+  ],
+  "components": [
+    {
+      "id": "cuda-win-x64",
+      "category": "gpu-optional",
+      "platform": "windows-x64",
+      "filename": "qqd-cuda-a4cb2b642ca8323dbd53.zip",
+      "bytes": null,
+      "dl_mib": 1106.34,
+      "installed_mib": 1640.86,
+      "file_count": 15,
+      "sha256": "f4c9f34b39ea8a8c60447a098d3337bc2ca4eb5982eb239bae2517ca771a844e"
+    },
+    {
+      "id": "cuda-dnn-win-x64",
+      "category": "gpu-optional",
+      "platform": "windows-x64",
+      "filename": "qqd-cuda-dnn-f7c50aae2293e79623cd.zip",
+      "bytes": null,
+      "dl_mib": 1092.62,
+      "installed_mib": 1598.05,
+      "file_count": 10,
+      "sha256": "810da24ff0d1e6b33b52f33aac7dac9fd0fa7f5a15dd2621a9b1b64a4d1dc243"
+    },
+    {
+      "id": "python-runtime-arm64",
+      "category": "ci-python-base",
+      "platform": "macos-arm64",
+      "filename": "python-runtime-arm64-f8df308b918750a4.tgz",
+      "bytes": 18018813,
+      "mib": 17.18,
+      "sha256": null
+    },
+    {
+      "id": "python-runtime-x86_64",
+      "category": "ci-python-base",
+      "platform": "macos-x86_64",
+      "filename": "python-runtime-x86_64-7b7b393c53c83715.tgz",
+      "bytes": 18337876,
+      "mib": 17.49,
+      "sha256": null
+    },
+    {
+      "id": "steinberg-vst3sdk",
+      "category": "ci-sdk",
+      "platform": "all",
+      "filename": "Steinberg-vst3sdk-3cdf9ca5d1f5b1b21e0a86832aa4abe55607bd96.zip",
+      "bytes": 14212742,
+      "mib": 13.55,
+      "sha256": null
+    },
+    {
+      "id": "juce",
+      "category": "ci-sdk",
+      "platform": "all",
+      "filename": "JUCE",
+      "bytes": null,
+      "mib": 25.8,
+      "sha256": null,
+      "note": "Referenced in packaging/macos/native-inputs.json"
+    },
+    {
+      "id": "ara-library",
+      "category": "ci-sdk",
+      "platform": "all",
+      "filename": "ARA_Library",
+      "bytes": null,
+      "mib": 2.3,
+      "sha256": null,
+      "note": "Referenced in packaging/macos/native-inputs.json"
+    },
+    {
+      "id": "ara-api",
+      "category": "ci-sdk",
+      "platform": "all",
+      "filename": "ARA_API",
+      "bytes": null,
+      "mib": 1.8,
+      "sha256": null,
+      "note": "Referenced in packaging/macos/native-inputs.json"
+    },
+    {
+      "id": "ara-sdk",
+      "category": "ci-sdk",
+      "platform": "all",
+      "filename": "ARA_SDK",
+      "bytes": null,
+      "mib": 0.01,
+      "sha256": null,
+      "note": "Referenced in packaging/macos/native-inputs.json"
+    }
+  ]
+}
